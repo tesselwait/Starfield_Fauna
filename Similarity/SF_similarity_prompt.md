@@ -9,9 +9,9 @@ How it works
 1. Parses the exact text format of your sample.
 2. Calculates the average softmax distribution for each true category.
 3. Calculates symmetric similarity between categories A and B.
-\[
+$$
 S_{AB}=\frac{P(B|A)+P(A|B)}{2}
-\]
+$$
 4. Converts similarity into target distances using a logarithmic transformation.
 5. Optimizes the 2D coordinates to minimize the weighted error between target and actual Euclidean distances, prioritizing stronger similarities.
 6. Generates a Matplotlib graph with 50 individually colored, numbered points and a category legend.
