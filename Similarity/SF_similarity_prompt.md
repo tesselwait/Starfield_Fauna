@@ -17,3 +17,5 @@ $$
 4. Converts similarity into target distances using a logarithmic transformation.
 5. Optimizes the 2D coordinates to minimize the weighted error between target and actual Euclidean distances, prioritizing stronger similarities.
 6. Generates a Matplotlib graph with 50 individually colored, numbered points and a category legend.
+
+![Interactive 3D similarity visualization](3d-map.gif)
